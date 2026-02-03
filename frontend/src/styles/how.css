@@ -1,0 +1,26 @@
+.tap{padding:60px}
+.tap-text h1{font-size:40px}
+.tap-box{
+  display:flex;
+  align-items:center;
+  margin-top:40px;
+  gap:40px
+}
+.reverse{flex-direction:row-reverse}
+.tap-img{width:400px;border-radius:20px}
+
+.faq{
+  padding:80px;
+  background:#fff
+}
+.faq h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:40px
+}
+.faq-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px
+}
+

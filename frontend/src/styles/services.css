@@ -1,0 +1,44 @@
+.services-section{
+  text-align:center;
+  padding:65px;
+}
+.services-box{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:40px;
+}
+.services-box img{
+  width:450px;
+  border-radius:20px;
+  border:black solid 2px;
+}
+.service-text{text-align:left;}
+
+.testimonial{
+  display:flex;
+  justify-content:center;
+  margin-top:40px;
+}
+.test-right{
+  background:#1665c1;
+  color:white;
+  padding:200px;
+  width:1000px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.gallery{
+  text-align:center;
+  padding:60px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.grid img{
+  width:100%;
+  border-radius:20px;
+}
